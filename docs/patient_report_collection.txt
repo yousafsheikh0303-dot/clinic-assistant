@@ -1,0 +1,54 @@
+Clinic Timings and Operational Calendar - Clinic Support Assistant
+
+This document outlines the operational schedule for the clinic. The support assistant must have a precise, up-to-the-minute understanding of when the clinic is open, when doctors are available, and when specific services are operational. Inaccurate timing information can lead to patient frustration and logistical chaos. This file serves as the single source of truth for all scheduling queries.
+
+1.  **Standard Clinic Hours:**
+    Our clinic operates on a fixed schedule throughout the week, with exceptions for national holidays. The clinic is designed to provide maximum convenience to the working population of Pakistan.
+    - **Monday to Saturday:** 9:00 AM to 9:00 PM. This extended hour of 9 PM allows patients to visit after work. This 12-hour day is the standard routine.
+    - **Sunday:** The clinic is closed for general OPD services. However, the clinic remains open for emergency services only, which is managed by a dedicated on-call team. This Sunday service is strictly for urgent cases, not for routine checkups.
+    - **Fridays (Jummah):** Please note that all OPD services are suspended between 1:00 PM and 2:00 PM. This is a designated break for Jummah prayers for our staff and doctors. The timing adjusts by 15 minutes during winter, but the standard is 1 PM to 2 PM.
+
+2.  **Departmental Timing Variations:**
+    Not all departments follow the same timings. This is a common source of confusion for patients, and the assistant must clarify these variations.
+    - **General OPD (Doctors):** Follows standard clinic hours 9 AM - 9 PM.
+    - **Laboratory Services:** 8:00 AM to 8:00 PM. Early morning hours (8 AM - 9 AM) are peak times for fasting blood tests, as patients often come before eating.
+    - **Pharmacy:** 9:00 AM to 9:00 PM, matching the clinic's standard hours.
+    - **Admin/Accounts Department:** 9:00 AM to 5:00 PM. This is important because payments or invoicing issues cannot be resolved after 5 PM.
+    - **Reception Desk:** The reception is operational from 8:00 AM to 9:00 PM, 30 minutes before the clinic opens to handle pre-booked patients and early morning requests.
+
+3.  **Special Services and Their Timings:**
+    Several services operate on a stricter schedule or only on specific days.
+    - **Telemedicine:** Available from 10:00 AM to 8:00 PM, Monday to Saturday.
+    - **ECG and X-Ray Services:** These are available from 9:00 AM to 8:00 PM, Monday to Saturday. They are not available on Sundays.
+    - **Ultrasound Scans:** These are performed only on Tuesdays, Thursdays, and Saturdays, from 3:00 PM to 8:00 PM, by a visiting specialist.
+    - **Vaccination Clinic:** The vaccination clinic for children and adults operates on Mondays and Wednesdays from 5:00 PM to 8:00 PM. It's a walk-in service.
+    - **Minor Surgery/Procedure Room:** Procedures are typically performed between 9:00 AM and 5:00 PM, Monday to Saturday, to ensure adequate recovery time for the patient before the clinic closes. The assistant should never book a procedure after 4:30 PM to allow for post-procedure monitoring.
+
+4.  **Doctor-Specific Timings:**
+    This is the most granular level of timing the assistant must manage. The assistant must have access to the doctor's digital calendar.
+    - **Dr. Ahmed (Cardiology):** Monday, Wednesday, Friday from 5 PM to 8 PM. Tuesday and Thursday morning from 10 AM to 12 PM (Surgery days are Wednesday).
+    - **Dr. Fatima (Gynecology):** Monday to Saturday, 10 AM to 2 PM. Evening slots are unavailable.
+    - **Dr. Hassan (General Physician):** Monday, Tuesday, Thursday, Saturday from 9 AM to 5 PM.
+    - **Dr. Khan (Dermatology):** Monday, Thursday, and Saturday from 4 PM to 9 PM. Tuesday and Friday from 10 AM to 2 PM. Wednesday: Off.
+    The assistant must check the system for real-time availability, as visiting doctors occasionally change their schedules.
+
+5.  **Public Holidays and Reduced Days:**
+    The clinic observes all major public holidays as declared by the Government of Pakistan.
+    - **Eid-ul-Fitr:** The clinic is closed for 3 days. A reduced schedule (5 PM - 9 PM) is operated on the 4th day to manage backlogs.
+    - **Eid-ul-Adha:** Closed for 3 days.
+    - **Independence Day (14th August):** The clinic is closed.
+    - **Allama Iqbal Day and Quaid-e-Azam Day:** The clinic operates on a reduced schedule (9 AM - 3 PM) on these national observances.
+    The assistant must update the clinic's phone message, website, and social media accounts with these holiday timings at least 2 weeks in advance.
+
+6.  **Handling Timing Queries:**
+    When a patient calls with a timing query, the assistant must provide a clear, definitive answer. Avoid vague answers like "probably." Here are some standard responses:
+    - **"What time do you close today?"** "We close at 9:00 PM. Last appointments are taken at 8:30 PM."
+    - **"Is the doctor available on Friday?"** "Dr. X is available on Friday from 4 PM to 8 PM, but please note we have a prayer break from 1 PM to 2 PM."
+    - **"Can I come for a blood test on Sunday?"** "I'm sorry, the lab is closed on Sundays. However, you can come on Monday at 8 AM."
+    - **"What if I get delayed?"** "We try to accommodate, but we strongly recommend arriving 15 minutes before your scheduled appointment to ensure we can see you without delay."
+
+7.  **Documenting Exceptions:**
+    The assistant should maintain a logbook of exceptions. For example, if a doctor is running 30 minutes late, the assistant must note it in the system. This helps the other staff in managing patient expectations. The clinic's scheduling software automatically sends a notification if a doctor's schedule is impacted, but a manual note by the assistant can help mitigate frustration.
+
+8.  **Proactive Communication:**
+    The clinic sends an automated reminder 24 hours in advance, but the assistant should still be prepared to answer questions. The assistant must proactively inform patients of the typical peak hours. "We are busiest between 10 AM and 12 PM and 5 PM and 7 PM. If you want to avoid the rush, we suggest you come between 2 PM and 4 PM."

@@ -1,0 +1,52 @@
+Laboratory Test Instructions - Clinic Support Assistant
+
+The purpose of this document is to provide clear, standardized instructions regarding laboratory tests. For a private clinic, precision in sample collection is critical for accurate diagnosis. The support assistant acts as the primary liaison between the patient and the laboratory, ensuring the patient understands all pre-test requirements, sample collection procedures, and result delivery timelines. Mismanagement of these instructions can lead to inaccurate results, requiring costly and stressful retests.
+
+1.  **Pre-Test Requirements:**
+    The most common failure in lab testing is patient non-compliance with pre-test preparation. The support assistant must confirm that the patient has understood and followed all instructions before they arrive for their blood draw.
+    - **Fasting Tests:** Many tests require fasting. For a "Fasting Blood Sugar" or "Lipid Profile," the patient must fast for 10-12 hours. Only plain water is allowed. No tea, coffee, or chewing gum. The assistant should clearly state this when the test is prescribed. The test must be scheduled in the early morning (between 8 AM and 10 AM) to ensure compliance.
+    - **Non-Fasting Tests:** Tests like CBC (Complete Blood Count), Thyroid Function Tests (TFTs), and most serology tests do not require fasting. The assistant should assure the patient that they can eat normally.
+    - **Special Preparations:** For certain tests, specific preparations are needed:
+        - **Urine Culture:** The patient must collect a "clean catch" mid-stream urine sample in a sterile container provided by the clinic. The patient should clean the area with the provided wipe before collection.
+        - **Stool Test:** The patient must collect a sample in a clean, dry container and avoid mixing it with urine.
+        - **Sputum Test:** The patient should rinse their mouth with water and then cough deeply to bring up sputum from the lungs.
+        - **Glucose Tolerance Test (GTT):** The patient must fast for 8 hours overnight. A blood sample is taken, then the patient consumes a sugary solution. Blood is then drawn at 1-hour and 2-hour intervals. The patient must remain seated in the clinic during this time and cannot eat.
+
+2.  **Sample Collection Process:**
+    The process is standardized to ensure patient safety and sample integrity.
+    - **Registration:** The patient must first register at the lab reception, providing their appointment ID or prescription.
+    - **Phlebotomy:** A trained phlebotomist will collect the sample. The assistant should inform patients that if they feel dizzy or faint, they should alert the phlebotomist immediately. The clinic has fainting supplies like orange juice to help recover.
+    - **Special Collections:** Tests like Arterial Blood Gas (ABG) or samples for specific microbiological cultures require more complex collection methods. These are performed only by senior technicians. The assistant is not to schedule these without verifying the technician's availability.
+
+3.  **Contraindications and Patient Safety:**
+    The assistant must be aware of safety protocols.
+    - **Allergies:** Patients must inform the technician of any latex allergy before the tourniquet is applied.
+    - **Blood Thinners:** Patients on blood thinners (e.g., Warfarin, Aspirin) must inform the technician, as they may bleed more.
+    - **Pregnancy:** Pregnant patients often have different reference ranges. The assistant should ensure the test is marked with the appropriate patient context.
+
+4.  **Result Delivery Timelines:**
+    Patients are often anxious to receive their results. The support assistant must provide realistic timeframes to manage expectations.
+    - **Routine Tests (CBC, Urinalysis, Fasting Sugar):** Results are typically available within 4-6 hours.
+    - **Lipid Profile, Liver Function Tests, Kidney Function Tests:** Results are available within 8-12 hours.
+    - **Specialty Tests (Thyroid, Vitamin D, B12, Hormonal Assays):** Results are available within 24-48 hours, as these may be processed in an off-site facility.
+    - **Culture Tests (Urine, Sputum, Stool):** Results take a minimum of 48-72 hours (for bacteria to grow).
+    - **Histopathology (Biopsy):** These are the longest, taking 7-10 days, as the sample needs processing, embedding, sectioning, and staining.
+    - **Critical Values:** If the result is critically abnormal (e.g., very low potassium or very high blood sugar), the lab will call the clinic's emergency number immediately. The support assistant must know who to contact in such a scenario.
+
+5.  **Result Retrieval:**
+    The patient can retrieve their results via three methods:
+    - **Portal/App:** Secure download in PDF format.
+    - **Email:** Sent to the registered email.
+    - **In-Person:** The patient can visit the clinic to collect a hard copy.
+    The support assistant must not share results over the phone for privacy reasons unless the patient has provided a specific passcode. The results are also automatically sent to the prescribing doctor's portal.
+
+6.  **Common Patient Queries:**
+    The assistant must be prepared for the following questions:
+    - "What does this test mean?" The assistant should not attempt to interpret medical results. Instead, they should say, "This test checks for X. The doctor will provide a full interpretation."
+    - "Can I eat/drink before this test?" Refer to the pre-test requirements.
+    - "Why is this test expensive?" The assistant can explain that certain reagents, like for hormonal panels, are imported and more expensive to process.
+
+7.  **External vs. Internal Lab:**
+    Our clinic has a core lab, but for highly specialized tests, we partner with a national reference lab.
+    - **Internal Lab:** For all standard and specialty tests. Results are often faster.
+    - **External Lab:** For advanced genetic testing, cardiac markers, or specific allergy panels. The assistant must inform the patient that the sample will be sent to an external lab and might take an extra day. The patient will also be charged an additional courier fee (PKR 500).

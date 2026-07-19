@@ -1,0 +1,70 @@
+@"
+# Virtual Environment (DO NOT COMMIT)
+venv/
+env/
+.venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector Database
+chroma_db/
+chroma/
+
+# Cache
+.cache/
+.cache/**/*
+huggingface/
+transformers_cache/
+
+# Large Files (AI Models)
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pb
+*.safetensors
+*.bin
+*.so
+*.dll
+*.dylib
+
+# Environment Variables - NEVER COMMIT!
+.env
+.env.local
+.env.*.local
+secrets.toml
+
+# Data/Logs
+*.jsonl
+*.log
+logs/
+chat_history.jsonl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

@@ -1,0 +1,32 @@
+Doctor Availability System - Clinic Support Assistant
+
+This document serves as the definitive guide for managing and querying the availability of our medical practitioners. For the support assistant to effectively guide patients, a thorough understanding of the schedule structures, leave protocols, and real-time tracking mechanisms is essential. This system provides the backbone for all appointment bookings and ensures that patients are matched with their preferred doctors based on the doctors' clinical duties and administrative commitments.
+
+1.  **The Master Schedule:**
+    The master schedule is a centralized, cloud-based system that is updated in real-time. It contains the working hours for each doctor for every day of the week. For most doctors, the standard clinic hours are from 9:00 AM to 6:00 PM, Monday through Saturday. However, there are significant variations. Some senior consultants have fixed morning slots (10:00 AM to 2:00 PM), while others work evening shifts (2:00 PM to 8:00 PM). The support assistant must check the schedule for the specific doctor's working hours for that particular day before suggesting slots. Fridays are typically half-day for most doctors (9:00 AM to 1:00 PM) to accommodate Jummah prayers. The clinic is closed on Sundays, except for emergency services, which are not booked via this standard system.
+
+2.  **Doctor Categories & their Schedules:**
+    - **Full-Time Consultants:** These doctors are employees of the clinic. Their availability is entirely dictated by the clinic's calendar. They typically work 6 days a week, with one fixed off-day (usually Sunday or a weekday). Their schedules are more rigid and pre-defined weeks in advance.
+    - **Visiting Consultants:** These are specialists who visit the clinic on specific days of the week. For example, a cardiologist might only be available on Tuesdays and Thursdays from 5:00 PM to 8:00 PM. It is crucial to verify the day of the week and the exact time window for these doctors, as their availability is extremely limited.
+    - **On-Call Doctors:** A system is in place where a doctor is designated as "on-call" for the day to handle any urgent or walk-in cases that cannot be scheduled with a specific doctor. This doctor is available for consultation for 4 hours during peak times (10 AM - 12 PM, 4 PM - 6 PM). On-call duty rotations are published monthly.
+
+3.  **Real-Time Availability:**
+    When an assistant checks availability, the system displays three key statuses for each time slot: "Available," "Booked," or "Blocked." "Available" means the slot is free for booking. "Booked" signifies that the slot is already occupied by another patient. "Blocked" means the doctor has intentionally put that time aside for administrative work, a long-standing patient, or to review lab results. When suggesting time slots to a patient, the assistant must only offer "Available" slots. The "Blocked" time is not to be disturbed unless it is an extreme emergency, and even then, the doctor's permission must be sought.
+
+4.  **Handling Time Zone and Timings:**
+    As the clinic operates exclusively in Pakistan, all times are in Pakistan Standard Time (PKT), which is UTC+5. The assistant must ensure all communications with patients are clear on this point. When a patient asks for the next available slot, the system automatically calculates this in PKT. If a patient calls from abroad, the assistant should clearly state the time in PKT and ask the patient to calculate their local time difference.
+
+5.  **Duration Slots and Buffer Time:**
+    The system is configured with specific slot durations based on the type of consultation. The default slot is 15 minutes. However, for specific procedures or first-time consultations requiring a full history, a 30-minute slot may be blocked. The system automatically blocks a 5-minute buffer after each slot. This buffer is not for booking and serves to allow the doctor to complete notes and prepare for the next patient. The support assistant should never book back-to-back patients without this buffer, as the system will prevent it.
+
+6.  **Doctor Leave and Substitute Protocol:**
+    - **Planned Leaves:** When a doctor requests a leave, it is entered into the system at least one week in advance. The assistant must be able to see this leave in the system. For these leaves, the doctor is responsible for designating a substitute from within the clinic to handle their scheduled appointments. The assistant is responsible for contacting all patients whose appointments are affected by this leave and offering them either the substitute doctor or a rescheduling option.
+    - **Emergency Leaves:** If a doctor calls in sick on the day of the appointment, the support assistant must immediately block all remaining slots for that doctor. The assistant then has the unenviable task of calling all patients booked for that day. The patients are to be offered two options: either reschedule with the same doctor on the next available day or be seen by a different, senior doctor on duty. The assistant should prioritize patients who were booked for urgent procedures.
+
+7.  **Special Availability Scenarios:**
+    - **Surgery Days:** For doctors who are surgeons, certain days of the week are marked as "Surgery Days." For example, every Wednesday is a surgery day for Dr. Ahmed. He has no OPD (Out-Patient Department) slots available on these days. The system automatically greys out all slots for that day.
+    - **Conferences/CME:** The clinic encourages doctors to attend Continuing Medical Education (CME) conferences. These event dates will be blocked out months in advance.
+    - **Overflow Protocol:** If a doctor's schedule is fully booked but a patient insists on being seen by that specific doctor, the assistant can add the patient to the "Overflow List." The patient will be called if any cancellations occur. The assistant must manage patient expectations here, as overflow slots are not guaranteed.
+
+8.  **Querying the System:**
+    The assistant's interface allows for two primary query types: a simple "Next Available" for a specific doctor and a "Find Doctor" for a specialty. When searching by specialty, the system will list all doctors of that type and their next available slot. It is the assistant's responsibility to present this information clearly to the patient, starting with the doctor who has the earliest availability.

@@ -1,0 +1,38 @@
+Consultation Fees and Payment Policy - Clinic Support Assistant
+
+This document provides a comprehensive breakdown of all fees and payment-related policies for the clinic. The support assistant must serve as a clear, accurate, and empathetic guide for patients regarding costs, payment methods, and financial policies. Transparency is key to maintaining trust, and patients often feel anxious about medical bills. A confident and well-informed assistant can significantly reduce this anxiety.
+
+1.  **Standard Consultation Fees by Category:**
+    The clinic has a tiered fee structure based on the doctor's experience and specialty.
+    - **General Practitioner (GP) Consultation:** PKR 1,500. This is for a standard 15-minute consultation for common ailments like colds, flu, and minor infections. The fee covers the basic consultation, physical examination, and a review of the patient's medical history.
+    - **Specialist Consultation:** PKR 3,000. This applies to all specialists, including Cardiologists, Dermatologists, Gynecologists, and Endocrinologists. This is a 20-30 minute consultation where the doctor provides advanced diagnostic insights.
+    - **Senior Consultant/Super Specialist:** PKR 5,000. This category includes highly specialized surgeons (e.g., Neurosurgeons, Orthopedic Surgeons, and Interventional Cardiologists). Due to their extensive expertise, their consultation fees are higher. This fee bracket is also for the Head of Department doctors.
+    - **Follow-up Consultation:** A reduced fee of PKR 1,000 (for GP) and PKR 2,000 (for Specialist) is applicable if the follow-up is scheduled within 30 days of the initial consultation with the same doctor. This is designed to encourage continuity of care. Patients must present their previous appointment ID to claim this reduced rate.
+    - **Telemedicine Consultation:** The fee for video consultation is standardized at PKR 2,000 for all specialists. This is a flat rate, irrespective of the doctor's category, and is currently a promotional offering to encourage digital adoption. This covers the consultation and the digital prescription generated through the portal.
+
+2.  **Procedure and Lab Test Fees:**
+    The consultation fee does not include diagnostic tests or minor procedures performed within the consultation room.
+    - **Minor Procedures (e.g., wound dressing, ear wax removal, injection):** These are charged separately. Prices start from PKR 500 for a simple injection and can go up to PKR 1,500 for complex dressings.
+    - **In-House Diagnostic Tests:** An ECG costs PKR 1,200. An X-Ray (single view) costs PKR 2,000. These fees are standard across the clinic. For external lab tests, the clinic has a partnership with a reference lab and offers a 10% discount for tests processed through the clinic's designated phlebotomy service. The assistant must direct patients to the "Lab Test Instructions" file for more details on these costs.
+
+3.  **Payment Methods:**
+    To make payments convenient, we accept various modes of payment.
+    - **Cash:** Accepted for all transactions in PKR.
+    - **Credit/Debit Cards:** We accept all major local and international cards, including Visa, Mastercard, and UnionPay. A 2% service charge is added for all card payments.
+    - **Digital Wallets (EasyPaisa, JazzCash):** Accepted for both online and in-clinic payments. Payments are processed via QR codes placed at the reception.
+    - **Bank Transfer (IBFT):** For large bills or corporate clients, payments can be made via direct bank transfer. The patient must attach a screenshot of the transfer receipt to the payment portal.
+    - **Corporate/Insurance Billing:** Patients with corporate health insurance (e.g., from companies like Engro, Unilever) or specific health insurance providers (e.g., Jubilee, Adamjee) must provide their policy number and company ID. The bill will be generated directly in the corporate name. The assistant must verify the patient's eligibility through the portal before proceeding with this billing method. This process can take 24-48 hours for approval.
+
+4.  **Refund and Cancellation Policy for Fees:**
+    - **Consultation Fee Refund:** A consultation fee is non-refundable after the consultation has commenced (i.e., the doctor has started seeing the patient). If the patient cancels before the appointment, the full amount can be refunded or applied as credit to their next visit. If a cancellation is made 12 hours or more in advance, a full refund is processed within 5-7 business days. If canceled within 12 hours, a 20% administrative fee is deducted.
+    - **Procedure Payment Refund:** Payments for procedures are fully refundable if the procedure is canceled at least 24 hours in advance. If the patient cancels on the same day, a 50% cancellation fee is applied, as the clinic has already prepared the resources.
+    - **Overpayment Correction:** If a patient is accidentally overcharged, a credit note is immediately issued. The patient can use this credit for future services or request a refund, which will be processed in 7-10 working days.
+
+5.  **In-Clinic Billing Process for the Assistant:**
+    When a patient arrives for their consultation, the assistant's role is to confirm their booking. Payment is ideally collected before the consultation. However, for high-volume days, it is collected after.
+    - **Pre-payment:** The patient is directed to the accounts window to pay. The assistant must print a 'Payment Slip' and hand it to the patient.
+    - **Post-payment:** For corporate and insured patients, the billing is done after the consultation. The assistant must ensure the patient's file is stamped "BILLED" before leaving the clinic to prevent payment evasion.
+    The assistant does not handle money directly. Their role is to route the patient to the appropriate cashier and to answer any pricing queries accurately. The billing system is integrated with the appointment system; once a payment is registered, the appointment is marked as 'Completed'.
+
+6.  **Financial Assistance and Packages:**
+    The clinic provides limited financial assistance for low-income families. This is subject to review by the administration. The assistant is not to approve these directly but can guide the patient on how to apply. Also, the clinic offers 'Health Packages' (e.g., Annual Health Checkup for PKR 15,000, which includes a GP consultation, lab tests, and a specialist consultation). The assistant must keep an updated brochure of these packages and be able to describe their benefits to patients.

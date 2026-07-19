@@ -1,0 +1,55 @@
+Emergency Guidance and Triage Protocol - Clinic Support Assistant
+
+This document is critical and represents the most sensitive duty of the support assistant. The clinic is a private, non-emergency facility. However, emergencies can and do occur on the premises or are reported by patients. The assistant's role in an emergency is to remain calm, provide clear guidance, and initiate the clinic's emergency protocols without panic. This is not just about providing medical advice, but about coordinating a response.
+
+1.  **Identifying a Medical Emergency:**
+    The assistant must be able to identify signs of a medical emergency based on patient verbal descriptions or visual observation.
+    - **Cardiac Symptoms:** Severe chest pain, pressure in the chest, pain radiating to the arm or jaw, shortness of breath, cold sweat, nausea. This is the top priority.
+    - **Stroke Symptoms:** Sudden numbness or weakness of the face, arm, or leg, especially on one side of the body; confusion, trouble speaking, severe headache with no known cause. Remember the acronym FAST: Face drooping, Arm weakness, Speech difficulty, Time to call for help.
+    - **Severe Allergic Reaction (Anaphylaxis):** Difficulty breathing, swelling of the lips/tongue/throat, hives, dizziness. This can occur after taking a new medicine or food.
+    - **Uncontrolled Bleeding:** Bleeding that does not stop with direct pressure, bleeding from a major artery, or severe internal injury.
+    - **Seizures:** Uncontrolled jerking movements, loss of consciousness, or blank staring.
+    - **Severe Trauma:** A fall, vehicle accident, or physical assault resulting in visible injuries.
+    - **Hyperglycemia/Hypoglycemia:** In diabetic patients, symptoms of very high blood sugar (confusion, thirst) or very low blood sugar (shaking, sweating, confusion) can be an emergency.
+    - **Severe Abdominal Pain:** Pain so severe that the patient is doubled over, which could indicate appendicitis or an aneurysm.
+
+2.  **Protocol for an Emergency on Clinic Premises:**
+    If an emergency occurs inside the clinic building, the assistant must act immediately.
+    - **Step 1: Activate Code Blue.** The clinic has an internal PA system. The assistant must dial the emergency extension (usually 999) and announce "Code Blue" with the location (e.g., "Code Blue, Reception Area"). This alerts the medical team.
+    - **Step 2: Do Not Move the Patient.** Unless the patient is in a life-threatening location (like on fire or in a flooded area), the assistant should not move them. Moving them could worsen injuries.
+    - **Step 3: Provide Basic First Aid.** The assistant is trained in basic life support (BLS). This includes applying pressure to bleeding wounds, placing an unconscious patient in the recovery position, and performing CPR if trained and qualified. The clinic has a crash cart with an AED (Automated External Defibrillator). The security guard is responsible for bringing the cart.
+    - **Step 4: Maintain a Clear Path.** Ensure that the path between the emergency location and the ambulance bay is clear of obstacles (chairs, trolleys).
+    - **Step 5: De-escalate.** Keep other patients calm. There may be a crowd. The assistant should request that other patients return to the waiting area to allow the medical team space to work.
+
+3.  **Protocol for a Caller Reporting an Emergency (Off-Site):**
+    This is the most common scenario for the support assistant.
+    - **Step 1: Stay Calm.** The caller will likely be panicked. A calm voice is the most effective tool. Speak slowly.
+    - **Step 2: Assess the Situation.** Ask the caller: "What is the emergency? Is the patient breathing? Are they conscious?" Establish the location of the patient.
+    - **Step 3: Call for Help.** Immediately dial the emergency ambulance service (e.g., 1122 in Pakistan) or the patient's local emergency number while the patient is still on the line. The assistant should not put the caller on hold.
+    - **Step 4: Follow the Triage Protocol.** Do NOT offer medical advice over the phone. You cannot diagnose over the phone. Do NOT say "It sounds like a heart attack" or "You should take this medicine." Instead, provide reassurance that help is on the way. You may instruct them to stop bleeding with a clean cloth or to keep the patient comfortable.
+    - **Step 5: Gather Information.** While waiting for the ambulance, ask for the patient's name, age, and the address. Relay this to the emergency dispatcher.
+    - **Step 6: Inform the Clinic.** After the call ends, the assistant must log the incident and inform the clinic's Duty Manager.
+
+4.  **Dos and Don'ts of Medical Advice:**
+    This is a strict legal boundary. The support assistant is not a doctor.
+    - **DON'T:** Say "You have pneumonia." Say "This could be a medical emergency."
+    - **DON'T:** Advise taking specific medications like Aspirin. (However, if a patient is having chest pain and has been prescribed nitroglycerin by their cardiologist, you can remind them to take it as directed by their doctor.)
+    - **DO:** Advise the patient to sit or lie down.
+    - **DO:** Reassure the patient that the ambulance is on its way.
+    - **DO:** Ask if they have a nearby relative who can assist.
+
+5.  **Internal Escalation Chain:**
+    The assistant must know whom to contact.
+    - **Primary:** The Senior Doctor on Duty. Located in the OPD area.
+    - **Secondary:** The Duty Manager/Clinic Administrator. Located in the admin office.
+    - **Tertiary:** The Medical Superintendent (MS) or CEO.
+
+6.  **Emergency Equipment and Drills:**
+    The clinic is equipped with a crash cart containing an AED, oxygen cylinders, and emergency medications. The security team and senior medical staff know how to use it. The clinic conducts a mock drill every quarter. The assistant must participate in these drills to stay prepared. The location of the nearest fire extinguisher and emergency exits should be known by heart.
+
+7.  **Post-Emergency Procedures:**
+    After an emergency is resolved, the assistant must:
+    - Complete an "Incident Report Form." This is a legal requirement.
+    - Ensure the patient's file is updated with a note regarding the emergency call.
+    - Check on the well-being of other patients and staff who witnessed the event.
+    - If the patient was transported to a hospital, record the hospital's name and the ambulance's service number for potential follow-up.
