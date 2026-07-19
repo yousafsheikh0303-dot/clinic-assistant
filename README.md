@@ -2,10 +2,6 @@
 
 A powerful Streamlit-powered intelligent assistant for healthcare clinics featuring AI agents for patient support, appointment scheduling, and medical information management.
 
-## 📸 Screenshots
-
-*[Add screenshots here after deployment]*
-
 ## ✨ Features
 
 ### 🤖 AI-Powered Features
